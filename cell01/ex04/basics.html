@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Basics</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 24px;
+            background-color: pink;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            color: white;
+            text-align: center;
+            font-size: 4rem;
+            margin-top: 20px;
+        }
+
+        .shops {
+            display: flex;
+            justify-content: center;
+            gap: 32px;
+            flex-wrap: wrap;
+            margin: 40px 0;
+        }
+
+        .shop-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .shop-item img {
+            width: 320px;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        hr {
+            border: none;
+            border-top: 2px solid white;
+            width: 100%;
+            margin: 32px 0 12px;
+        }
+
+        .footer {
+            text-align: right;
+            font-style: italic;
+            font-family: monospace;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Basics ★</h1>
+    <div class="shops">
+        <div class="shop-item">
+            <img src="shop1.jpg" alt="Online shop 1">
+            <a href="https://www.amazon.com">Amazon</a>
+        </div>
+        <div class="shop-item">
+            <img src="shop2.jpg" alt="Online shop 2">
+            <a href="https://www.ebay.com">eBay</a>
+        </div>
+    </div>
+    <hr>
+    <div class="footer">&copy; login 2026</div>
+</body>
+
+</html>
