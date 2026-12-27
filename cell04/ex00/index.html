@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BKK Bite Guide | Bangkok Street Food</title>
+    <!-- Connect our external CSS stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- STICKY NAVIGATION BAR -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#hero" class="logo">BKK Bite Guide</a>
+
+            <nav aria-label="Main navigation">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#dishes">Dishes</a></li>
+                    <li><a href="#markets">Markets</a></li>
+                    <li><a href="#picker">Dish Picker</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-controls">
+                <button id="themeToggle" class="btn-outline" type="button" aria-label="Toggle night market theme">
+                    🌙 Night Mode
+                </button>
+                <button id="menuToggle" class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false">
+                    ☰
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- SECTION 1: HERO -->
+        <section id="hero" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <span class="badge">Bangkok Local Favorites</span>
+                    <h1>Taste Bangkok, One Street Stall at a Time</h1>
+                    <p>
+                        From smoky wok-fried noodles to fiery papaya salad and sweet mango sticky rice,
+                        explore the essential dishes and night markets that keep Bangkok awake past midnight.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#dishes" class="btn-primary">Explore Dishes</a>
+                        <a href="#picker" class="btn-secondary">Pick My Dinner</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <img src="images/street-food-hero.svg"
+                        alt="Illustration of a steaming bowl of Bangkok street food noodles with lime and chopsticks"
+                        class="hero-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: ICONIC DISHES WITH CATEGORY FILTER -->
+        <section id="dishes" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Iconic Street Dishes</h2>
+                    <p>Filter by craving to find your next meal—all usually under 100 THB.</p>
+                </div>
+
+                <!-- JavaScript Category Filter Buttons -->
+                <div class="filter-bar" role="group" aria-label="Filter dishes by category">
+                    <button class="filter-btn active" type="button" data-category="all">All (6)</button>
+                    <button class="filter-btn" type="button" data-category="noodles">Noodles</button>
+                    <button class="filter-btn" type="button" data-category="spicy">Spicy</button>
+                    <button class="filter-btn" type="button" data-category="sweet">Sweet</button>
+                </div>
+
+                <!-- Dish Cards Grid -->
+                <div class="card-grid" id="dishGrid">
+                    <article class="card dish-card" data-category="noodles">
+                        <div class="card-top">
+                            <span class="tag">Noodles</span>
+                            <span class="price">60–90 THB</span>
+                        </div>
+                        <h3>Pad Thai (ผัดไทย)</h3>
+                        <p>
+                            Chewy rice noodles stir-fried over high heat with tamarind sauce, tofu, egg,
+                            dried shrimp, crushed peanuts, and fresh lime.
+                        </p>
+                        <p class="meta"><strong>Spice:</strong> Mild · <strong>Best area:</strong> Talat Noi</p>
+                    </article>
+
+                    <article class="card dish-card" data-category="noodles">
+                        <div class="card-top">
+                            <span class="tag">Noodles</span>
+                            <span class="price">20–60 THB</span>
+                        </div>
+                        <h3>Boat Noodles (ก๋วยเตี๋ยวเรือ)</h3>
+                        <p>
+                            Rich, aromatic dark broth simmered with cinnamon, star anise, and herbs,
+                            traditionally served in small bowls so you can stack them high.
+                        </p>
+                        <p class="meta"><strong>Spice:</strong> Medium · <strong>Best area:</strong> Victory Monument
+                        </p>
+                    </article>
+
+                    <article class="card dish-card" data-category="spicy">
+                        <div class="card-top">
+                            <span class="tag">Spicy</span>
+                            <span class="price">50–70 THB</span>
+                        </div>
+                        <h3>Som Tum Thai (ส้มตำไทย)</h3>
+                        <p>
+                            Crunchy shredded green papaya pounded in a mortar with chili, garlic,
+                            palm sugar, lime juice, tomatoes, and roasted peanuts.
+                        </p>
+                        <p class="meta"><strong>Spice:</strong> Hot · <strong>Best area:</strong> Everywhere in BKK</p>
+                    </article>
+
+                    <article class="card dish-card" data-category="spicy">
+                        <div class="card-top">
+                            <span class="tag">Spicy</span>
+                            <span class="price">80–150 THB</span>
+                        </div>
+                        <h3>Tom Yum Goong (ต้มยำกุ้ง)</h3>
+                        <p>
+                            Bold hot-and-sour prawn soup infused with lemongrass, galangal, kaffir lime leaves,
+                            mushrooms, and Thai bird's eye chilies.
+                        </p>
+                        <p class="meta"><strong>Spice:</strong> Hot · <strong>Best area:</strong> Banthat Thong</p>
+                    </article>
+
+                    <article class="card dish-card" data-category="sweet">
+                        <div class="card-top">
+                            <span class="tag">Sweet</span>
+                            <span class="price">70–120 THB</span>
+                        </div>
+                        <h3>Mango Sticky Rice (ข้าวเหนียวมะม่วง)</h3>
+                        <p>
+                            Sweet ripe Nam Dok Mai mango paired with warm glutinous rice soaked in
+                            salty-sweet coconut cream and topped with crispy mung beans.
+                        </p>
+                        <p class="meta"><strong>Spice:</strong> None · <strong>Best area:</strong> Thonglor / Ari</p>
+                    </article>
+
+                    <article class="card dish-card" data-category="sweet">
+                        <div class="card-top">
+                            <span class="tag">Sweet</span>
+                            <span class="price">30–50 THB</span>
+                        </div>
+                        <h3>Khanom Krok (ขนมครก)</h3>
+                        <p>
+                            Bite-sized coconut pancakes griddled in cast-iron molds—crispy on the outside,
+                            warm and custardy inside, topped with green onion or sweet corn.
+                        </p>
+                        <p class="meta"><strong>Spice:</strong> None · <strong>Best area:</strong> Morning Markets</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: NIGHT MARKETS & FOOD STREETS -->
+        <section id="markets" class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Where to Eat in Bangkok</h2>
+                    <p>Three legendary neighborhoods to experience street food like a local.</p>
+                </div>
+
+                <div class="card-grid">
+                    <article class="card">
+                        <h3>Yaowarat Road (Chinatown)</h3>
+                        <p>
+                            Neon signs and sizzling woks line this historic avenue. Famous for peppery rolled
+                            noodle soup (Kuay Jab), grilled seafood, and toasted milk buns.
+                        </p>
+                        <p class="meta"><strong>Hours:</strong> 6:00 PM – 11:00 PM · <strong>MRT:</strong> Wat Mangkon
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Banthat Thong Road</h3>
+                        <p>
+                            A lively student-favorite food street near Chulalongkorn University packed with
+                            modern dessert cafes, wok-tossed basil rice, and late-night snacks.
+                        </p>
+                        <p class="meta"><strong>Hours:</strong> 5:30 PM – 11:30 PM · <strong>BTS:</strong> National
+                            Stadium</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Or Tor Kor Market</h3>
+                        <p>
+                            A bright, clean daytime fresh market prized for top-quality curries, grilled pork
+                            skewers (Moo Ping), and seasonal tropical fruits.
+                        </p>
+                        <p class="meta"><strong>Hours:</strong> 7:00 AM – 4:00 PM · <strong>MRT:</strong> Kamphaeng Phet
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: INTERACTIVE RANDOM DISH PICKER -->
+        <section id="picker" class="section">
+            <div class="container">
+                <div class="picker-box">
+                    <h2>Can't Decide What to Eat?</h2>
+                    <p>Click the button below and let BKK Bite Guide pick your next street food dish.</p>
+
+                    <button id="pickDishBtn" class="btn-primary" type="button">
+                        🎲 Pick a Dish for Me
+                    </button>
+
+                    <div id="pickerResult" class="picker-result" aria-live="polite">
+                        <p class="picker-placeholder">Your recommendation will appear right here!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p><strong>BKK Bite Guide</strong> — Built for 42 Bangkok Discovery Piscine Rush</p>
+            <p class="footer-sub">Created with HTML5, CSS3, and Vanilla JavaScript by xlogin &amp; ylogin</p>
+        </div>
+    </footer>
+
+    <!-- Load JavaScript at the end so HTML elements exist before the script runs -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
